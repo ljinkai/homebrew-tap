@@ -1,9 +1,9 @@
 cask "unbloat" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "7fcad6f155b58fe79798dd9f86564d159a2d3d3774af2160c299961a6c22b5ef",
-         intel: "352515995b4b6824419caa7cc73906c1b422ba45bfd72118f0a4304b8f3bae4a"
+  version "0.1.1"
+  sha256 arm:   "e145fafb9e508a033b6f4e1869e15d285fc7149684654493a467e016dffb5348",
+         intel: "3aba141317103482ca669c8f7ba400b537f144cd08ed6cdd2d678430e9272104"
 
   url "https://github.com/ljinkai/unbloat/releases/download/v#{version}/Unbloat_#{version}_#{arch}.dmg"
   name "Unbloat"
